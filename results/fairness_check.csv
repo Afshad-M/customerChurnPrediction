@@ -1,0 +1,5 @@
+Attribute,Group,Customers,Actual churn,Predicted churn,Recall,Precision,False positive rate
+SeniorCitizen,No,1187,0.233,0.345,0.743,0.501,0.224
+SeniorCitizen,Yes,222,0.441,0.635,0.878,0.61,0.444
+gender,Female,687,0.281,0.392,0.762,0.546,0.247
+gender,Male,722,0.251,0.389,0.796,0.512,0.253

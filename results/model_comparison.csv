@@ -1,0 +1,7 @@
+Model,Setting,CV F1,Train Acc,Accuracy,Precision,Recall,F1,ROC-AUC
+KNN,Default,0.535,0.84,0.762,0.554,0.532,0.543,0.777
+KNN,Tuned,0.603,0.807,0.777,0.582,0.57,0.576,0.826
+Logistic Regression,Default,0.593,0.806,0.806,0.657,0.559,0.604,0.842
+Logistic Regression,Tuned,0.63,0.753,0.742,0.51,0.786,0.618,0.841
+Random Forest,Default,0.544,0.998,0.781,0.612,0.481,0.539,0.821
+Random Forest,Tuned,0.636,0.818,0.757,0.529,0.778,0.63,0.84
